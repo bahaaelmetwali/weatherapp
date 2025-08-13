@@ -1,0 +1,2 @@
+D:/flutter project/weatherapp/android/app/.cxx/Debug/5k3z3vjh/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/flutter project/weatherapp/android/app/.cxx/Debug/5k3z3vjh/armeabi-v7a/CMakeFiles/rebuild_cache.dir
